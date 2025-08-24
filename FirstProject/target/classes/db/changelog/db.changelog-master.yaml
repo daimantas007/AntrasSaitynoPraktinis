@@ -1,0 +1,4 @@
+databaseChangeLog:
+  - include: { file: db/changelog/db.changelog-cinema.xml }
+  - include: { file: db/changelog/db.changelog-movie.xml }
+  - include: { file: db/changelog/db.changelog-data.xml }

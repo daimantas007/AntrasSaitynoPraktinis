@@ -1,0 +1,14 @@
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\FirstProjectApplication.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\model\Cinema.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\model\Movie.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\repository\CinemaRepository.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\repository\MovieRepository.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\DemoRunner.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\net\XmlClient.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\net\XmlServer.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\soap\CinemaSoap.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\soap\CinemaSoapImpl.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\soap\SoapServer.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\soapclient\SoapClientMain.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\transform\DocTransformRunner.java
+C:\Users\mylor\Desktop\FirstProject\src\main\java\lt\viko\eif\d\stankevicius\FirstProject\service\XmlTransformer.java

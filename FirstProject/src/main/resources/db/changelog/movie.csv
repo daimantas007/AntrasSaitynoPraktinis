@@ -1,0 +1,11 @@
+code,title,genre,duration_min,rating,age_restricted,cinema_id
+MV001,Dune,Sci-Fi,155,8.3,false,CIN001
+MV002,Oppenheimer,Drama,180,8.6,true,CIN001
+MV003,Inside Out 2,Animation,96,8.1,false,CIN001
+MV004,Top Gun Maverick,Action,131,8.2,false,CIN001
+MV005,Barbie,Comedy,114,7.0,false,CIN001
+MV006,The Batman,Action,176,7.8,true,CIN001
+MV007,Spider-Verse,Animation,140,8.7,false,CIN001
+MV008,Interstellar,Sci-Fi,169,8.6,false,CIN001
+MV009,Inception,Sci-Fi,148,8.8,true,CIN001
+MV010,Whiplash,Drama,106,8.5,true,CIN001

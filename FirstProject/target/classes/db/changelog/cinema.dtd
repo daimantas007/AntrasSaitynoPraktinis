@@ -1,0 +1,16 @@
+<!ELEMENT cinema (id, name, city, address, screens, rating, open, category, movies)>
+        <!ELEMENT id (#PCDATA)>
+        <!ELEMENT name (#PCDATA)>
+        <!ELEMENT city (#PCDATA)>
+        <!ELEMENT address (#PCDATA)>
+        <!ELEMENT screens (#PCDATA)>
+        <!ELEMENT rating (#PCDATA)>
+        <!ELEMENT open (#PCDATA)>
+        <!ELEMENT category (#PCDATA)>
+        <!ELEMENT movies (movie+)>
+        <!ELEMENT movie (code, title, genre, durationMin, rating, ageRestricted)>
+        <!ELEMENT code (#PCDATA)>
+        <!ELEMENT title (#PCDATA)>
+        <!ELEMENT genre (#PCDATA)>
+        <!ELEMENT durationMin (#PCDATA)>
+        <!ELEMENT ageRestricted (#PCDATA)>

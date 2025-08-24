@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.23.xsd">
+
+    <changeSet id="seed-cinema" author="d.stankevicius">
+        <insert tableName="cinema">
+            <column name="id" value="CIN001"/>
+            <column name="name" value="Forum Cinema"/>
+            <column name="city" value="Vilnius"/>
+            <column name="address" value="Ozo g. 18"/>
+            <column name="screens" valueNumeric="8"/>
+            <column name="rating" valueNumeric="4.6"/>
+            <column name="open" valueBoolean="true"/>
+            <column name="category" value="A"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-movies" author="you">
+        <loadData file="db/changelog/movie.csv" tableName="movie" separator=","/>
+    </changeSet>
+
+</databaseChangeLog>

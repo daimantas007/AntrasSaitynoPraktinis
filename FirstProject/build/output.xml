@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<cinema>
+    <id>CIN001</id>
+    <name>Forum Cinema</name>
+    <city>Vilnius</city>
+    <address>Ozo g. 18</address>
+    <screens>8</screens>
+    <rating>4.6</rating>
+    <open>true</open>
+    <category>65</category>
+    <movies>
+        <movie>
+            <code>MV001</code>
+            <title>Dune</title>
+            <genre>Sci-Fi</genre>
+            <durationMin>155</durationMin>
+            <rating>8.3</rating>
+            <ageRestricted>false</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV002</code>
+            <title>Oppenheimer</title>
+            <genre>Drama</genre>
+            <durationMin>180</durationMin>
+            <rating>8.6</rating>
+            <ageRestricted>true</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV003</code>
+            <title>Inside Out 2</title>
+            <genre>Animation</genre>
+            <durationMin>96</durationMin>
+            <rating>8.1</rating>
+            <ageRestricted>false</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV004</code>
+            <title>Top Gun Maverick</title>
+            <genre>Action</genre>
+            <durationMin>131</durationMin>
+            <rating>8.2</rating>
+            <ageRestricted>false</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV005</code>
+            <title>Barbie</title>
+            <genre>Comedy</genre>
+            <durationMin>114</durationMin>
+            <rating>7.0</rating>
+            <ageRestricted>false</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV006</code>
+            <title>The Batman</title>
+            <genre>Action</genre>
+            <durationMin>176</durationMin>
+            <rating>7.8</rating>
+            <ageRestricted>true</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV007</code>
+            <title>Spider-Verse</title>
+            <genre>Animation</genre>
+            <durationMin>140</durationMin>
+            <rating>8.7</rating>
+            <ageRestricted>false</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV008</code>
+            <title>Interstellar</title>
+            <genre>Sci-Fi</genre>
+            <durationMin>169</durationMin>
+            <rating>8.6</rating>
+            <ageRestricted>false</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV009</code>
+            <title>Inception</title>
+            <genre>Sci-Fi</genre>
+            <durationMin>148</durationMin>
+            <rating>8.8</rating>
+            <ageRestricted>true</ageRestricted>
+        </movie>
+        <movie>
+            <code>MV010</code>
+            <title>Whiplash</title>
+            <genre>Drama</genre>
+            <durationMin>106</durationMin>
+            <rating>8.5</rating>
+            <ageRestricted>true</ageRestricted>
+        </movie>
+    </movies>
+</cinema>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.23.xsd">
+
+    <changeSet id="movie-1" author="d.stankevicius">
+        <createTable tableName="movie">
+            <column name="code" type="varchar(20)"><constraints primaryKey="true" nullable="false"/></column>
+            <column name="title" type="varchar(200)"/>
+            <column name="genre" type="varchar(50)"/>
+            <column name="duration_min" type="int"/>
+            <column name="rating" type="float"/>
+            <column name="age_restricted" type="boolean"/>
+            <column name="cinema_id" type="varchar(20)"/>
+        </createTable>
+        <addForeignKeyConstraint baseTableName="movie" baseColumnNames="cinema_id"
+                                 referencedTableName="cinema" referencedColumnNames="id"
+                                 constraintName="fk_movie_cinema"/>
+    </changeSet>
+
+</databaseChangeLog>
